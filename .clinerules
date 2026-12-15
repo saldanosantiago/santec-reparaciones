@@ -22,3 +22,7 @@ Mantén siempre la identidad visual, paleta de colores y tipografías existentes
      - Enlaces externos sin `rel="noopener noreferrer"`.
      - Claves o API keys expuestas en el código cliente.
    - Al final de tu respuesta, entregas un mini reporte de 3 líneas con el estado de seguridad y calidad.
+   
+   ## Flujo de Git al finalizar cada tarea
+- Al terminar de aplicar las ediciones solicitadas y verificar que no haya errores de sintaxis, ejecuta automáticamente `git status`, `git add .` y `git commit -m "<tipo>: <descripción corta en español>"` siguiendo el estándar Conventional Commits (`feat:`, `fix:`, `style:`, `refactor:`, `chore:`).
+- NUNCA ejecutes `git push` de forma automática; deja siempre la subida al repositorio remoto para revisión manual.

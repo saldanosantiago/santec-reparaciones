@@ -32,7 +32,9 @@
                 </button>
                 <ul class="nav-links">
                     <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#cotizador">Cotizador</a></li>
                     <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li><a href="#ubicacion">Ubicación</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                 </ul>
@@ -84,6 +86,56 @@
                     <h3>Cambio de pin de carga</h3>
                     <p>Todas las marcas y modelos</p>
                 </article>
+            </div>
+        </section>
+
+        <!-- SECCION COTIZADOR (MEJORA 1) -->
+        <section id="cotizador">
+            <div class="cotizador-header">
+                <p class="eyebrow">Calculá tu arreglo</p>
+                <h2>Cotizador <span class="accent">Instantáneo</span></h2>
+                <p>Seleccioná tu equipo y la falla para armar tu consulta directa por WhatsApp</p>
+            </div>
+
+            <div class="cotizador-card">
+                <form id="cotizador-form">
+                    <div class="cotizador-grid">
+                        <div class="form-group">
+                            <label for="cotizador-marca">Marca del celular</label>
+                            <select id="cotizador-marca" class="form-select" required>
+                                <option value="" disabled selected>Seleccioná la marca</option>
+                                <option value="iPhone">iPhone (Apple)</option>
+                                <option value="Samsung">Samsung</option>
+                                <option value="Motorola">Motorola</option>
+                                <option value="Xiaomi">Xiaomi / Redmi</option>
+                                <option value="Huawei">Huawei</option>
+                                <option value="Otra marca">Otra marca</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cotizador-modelo">Modelo (Opcional)</label>
+                            <input type="text" id="cotizador-modelo" class="form-control" placeholder="Ej: Moto G22, S21, iPhone 11...">
+                        </div>
+
+                        <div class="form-group cotizador-full">
+                            <label for="cotizador-falla">Servicio o problema principal</label>
+                            <select id="cotizador-falla" class="form-select" required>
+                                <option value="" disabled selected>Seleccioná el problema</option>
+                                <option value="Cambio de módulo / Pantalla rota">Cambio de módulo / Pantalla rota</option>
+                                <option value="Cambio de batería (No retiene carga)">Cambio de batería (No retiene carga)</option>
+                                <option value="Cambio de pin de carga / No carga">Cambio de pin de carga / No carga</option>
+                                <option value="Problemas de audio / Micrófono / Altavoz">Problemas de audio / Micrófono / Altavoz</option>
+                                <option value="Reparación por daños de humedad / Agua">Reparación por daños de humedad / Agua</option>
+                                <option value="Otro problema técnico / Diagnóstico general">Otro problema técnico / Diagnóstico general</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-cotizar">
+                        <i class="fa-brands fa-whatsapp"></i> Consultar precio y demora por WhatsApp
+                    </button>
+                </form>
             </div>
         </section>
 
@@ -180,6 +232,67 @@
             </div>
         </section>
 
+        <!-- SECCION PREGUNTAS FRECUENTES (MEJORA 3) -->
+        <section id="faq">
+            <div class="faq-header">
+                <p class="eyebrow">Dudas frecuentes</p>
+                <h2>Preguntas <span class="accent">Frecuentes</span></h2>
+                <p>Todo lo que necesitás saber antes de traer tu celular a reparar</p>
+            </div>
+
+            <div class="faq-container">
+                <details class="faq-item" open>
+                    <summary class="faq-question">
+                        <span>¿Cuánto demora la reparación de mi celular?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Los trabajos habituales como cambio de módulo/pantalla, reemplazo de batería o cambio de pin de carga se entregan generalmente <strong>en el mismo día</strong> (entre 2 y 4 horas según demanda). En reparaciones más complejas a nivel placa te brindamos un plazo estimado exacto en el diagnóstico.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>¿Los repuestos y arreglos tienen garantía?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Sí, absolutamente. Todas nuestras reparaciones cuentan con <strong>garantía propia por escrito</strong> para cubrir cualquier eventualidad de fábrica del repuesto instalado. Te damos tranquilidad total sobre nuestro trabajo.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>¿El presupuesto o diagnóstico tiene algún costo?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>No, el presupuesto es <strong>100% sin cargo y sin compromiso</strong>. Podés escribirnos por WhatsApp o acercarte a nuestro taller en Calle La Pampa 1678 para que evaluemos tu equipo.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>¿Se pierden mis fotos, contactos y datos al repararlo?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>En arreglos de hardware (como pantalla, pin o batería) <strong>tus datos personales se mantienen intactos</strong>. Cuidamos rigurosamente la privacidad de tu información y no tocamos tus archivos.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>¿Qué medios de pago aceptan?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Aceptamos efectivo, transferencias bancarias (alias/CBU), Mercado Pago y tarjetas de débito/crédito. Abonás una vez que tu equipo esté reparado y comprobado en nuestro taller.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
         <section id="contacto">
             <div class="contacto-container">
                 <div class="contacto-banner">
@@ -237,11 +350,12 @@
                 </p>
             </div>
             <div class="footer-links">
-                <!-- Mejora A: Corrección de sintaxis de etiqueta HTML -->
                 <p class="footer-col-title">Links rápidos</p>
                 <a href="#servicios">Servicios</a>
+                <a href="#cotizador">Cotizador</a>
                 <a href="#nosotros">Sobre nosotros</a>
                 <a href="#ubicacion">Ubicación</a>
+                <a href="#faq">Preguntas</a>
                 <a href="#contacto">Contacto</a>
             </div>
             <div>
@@ -262,29 +376,29 @@
         </div>
         <div class="footer-bottom">
             <span>© 2026 Santec. Todos los derechos reservados.</span>
-            <!-- Mejora B: Atributos aria-label y rel en enlaces externos/sociales -->
+            <!-- Atributos aria-label y rel en enlaces externos/sociales -->
             <div class="footer-redes">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Santec"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Santec"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/santecreparacion/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Santec"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61568840243725" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Santec"><i class="fa-brands fa-facebook"></i></a>
                 <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Santec"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
         </div>
     </footer>
 
-    <!-- Mejora C: Botón flotante de WhatsApp para mejorar conversión -->
-    <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Consultar por WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+    <!-- Botón flotante de WhatsApp animado con badge "En línea" (Mejora 2) -->
+    <div class="whatsapp-float-container">
+        <div class="whatsapp-tooltip">
+            <span class="status-dot"></span>
+            <span class="status-text">Atención en línea</span>
+        </div>
+        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Consultar por WhatsApp con Santec">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="whatsapp-pulse"></span>
+        </a>
+    </div>
 
-    <script>
-        const toggle = document.querySelector('.nav-toggle');
-        const navLinks = document.querySelector('.nav-links');
-
-        toggle.addEventListener('click', function () {
-            navLinks.classList.toggle('active');
-        });
-
-    </script>
+    <!-- Script principal modular -->
+    <script src="script.js"></script>
 </body>
 
 </html>
