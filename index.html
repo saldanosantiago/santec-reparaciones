@@ -11,6 +11,12 @@
     <!-- Autor -->
     <meta name="author" content="Santiago - Santec">
 
+    <!-- Metadatos de Geolocalización (San Fernando del Valle de Catamarca, Argentina) -->
+    <meta name="geo.region" content="AR-K">
+    <meta name="geo.placename" content="San Fernando del Valle de Catamarca">
+    <meta name="geo.position" content="-28.4722051;-65.7878844">
+    <meta name="ICBM" content="-28.4722051, -65.7878844">
+
     <!-- Para que se vea bien cuando alguien comparte el link en WhatsApp o redes -->
     <meta property="og:title" content="Santec - Reparaciones">
     <meta property="og:description" content="Servicio técnico de celulares en Catamarca. Presupuesto sin cargo.">
@@ -19,6 +25,61 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="estilos.css">
     <title>Santec - Reparaciones de celulares en Catamarca</title>
+
+    <!-- Marcado Estructurado JSON-LD (SEO Local / Schema.org) -->
+    <!-- NOTA PARA SANTIAGO: Podés actualizar o comprobar tu dirección exacta, teléfono, coordenadas u horarios modificando los valores del JSON abajo -->
+    <!-- Campos a personalizar si cambian:
+         - image: URL de tu logo o imagen oficial
+         - telephone: Teléfono o WhatsApp oficial
+         - url: Dominio web oficial de Santec
+         - streetAddress: Dirección exacta
+         - opens / closes: Horario de apertura y cierre (formato HH:MM)
+    -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "MobilePhoneStore"],
+      "name": "Santec Reparaciones",
+      "image": "https://santec.com.ar/img/favicon.ico",
+      "description": "Servicio técnico especializado en reparación de celulares en Catamarca. Cambio de módulo, batería y pin de carga con garantía.",
+      "telephone": "+5493834803604",
+      "url": "https://santec.com.ar",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle La Pampa 1678",
+        "addressLocality": "San Fernando del Valle de Catamarca",
+        "addressRegion": "Catamarca",
+        "postalCode": "K4700",
+        "addressCountry": "AR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -28.4722051,
+        "longitude": -65.7878844
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/santecreparacion/",
+        "https://www.facebook.com/profile.php?id=61568840243725",
+        "https://wa.me/5493834803604"
+      ]
+    }
+    </script>
 </head>
 
 <body>

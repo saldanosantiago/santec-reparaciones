@@ -20,8 +20,16 @@ body {
 }
 
 
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
 .nav-container {
-    background-color: var(--color-card);
+    background-color: rgba(13, 20, 33, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--color-accent-hover);
     display: flex;
     align-items: center;
@@ -829,13 +837,14 @@ MAS DETALLES
         display: none;
         flex-direction: column;
         position: absolute;
-        top: 60px;
+        top: 100%;
         left: 0;
         width: 100%;
         background: var(--color-card);
         padding: 20px;
         gap: 20px;
         border-bottom: 1px solid var(--color-border);
+        box-sizing: border-box;
     }
 
     .nav-links.active {
