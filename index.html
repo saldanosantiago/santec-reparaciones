@@ -29,50 +29,50 @@
     <!-- Marcado Estructurado JSON-LD (SEO Local / Schema.org) -->
     <!-- NOTA PARA SANTIAGO: Podés actualizar o comprobar tu dirección exacta, teléfono, coordenadas u horarios modificando los valores indicados abajo -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "MobilePhoneStore"],
+  "name": "Santec Reparaciones",
+  "image": "https://santec-reparaciones.netlify.app/img/favicon.ico",
+  "description": "Servicio técnico especializado en reparación de celulares en Catamarca. Cambio de módulo, batería y pin de carga con garantía.",
+  "telephone": "+5493834803604",
+  "url": "https://santec-reparaciones.netlify.app",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle La Pampa 1678",
+    "addressLocality": "San Fernando del Valle de Catamarca",
+    "addressRegion": "Catamarca",
+    "postalCode": "K4700",
+    "addressCountry": "AR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -28.4722051,
+    "longitude": -65.7878844
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "MobilePhoneStore"],
-      "name": "Santec Reparaciones",
-      "image": "https://santec.com.ar/img/favicon.ico", /* REEMPLAZAR: URL de tu logo o imagen representativa si posees un dominio final */
-      "description": "Servicio técnico especializado en reparación de celulares en Catamarca. Cambio de módulo, batería y pin de carga con garantía.",
-      "telephone": "+5493834803604", /* REEMPLAZAR/COMPROBAR: Teléfono o WhatsApp de contacto */
-      "url": "https://santec.com.ar", /* REEMPLAZAR: Dominio o enlace web definitivo de Santec */
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Calle La Pampa 1678", /* REEMPLAZAR/COMPROBAR: Calle y número exacto */
-        "addressLocality": "San Fernando del Valle de Catamarca",
-        "addressRegion": "Catamarca",
-        "postalCode": "K4700",
-        "addressCountry": "AR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -28.4722051,
-        "longitude": -65.7878844
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday"
-          ],
-          "opens": "09:00", /* REEMPLAZAR: Horario real de apertura */
-          "closes": "22:00"  /* REEMPLAZAR: Horario real de cierre */
-        }
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
       ],
-      "sameAs": [
-        "https://www.instagram.com/santecreparacion/",
-        "https://www.facebook.com/profile.php?id=61568840243725",
-        "https://wa.me/5493834803604"
-      ]
+      "opens": "09:00",
+      "closes": "22:00"
     }
-    </script>
+  ],
+  "sameAs": [
+    "https://www.instagram.com/santecreparacion/",
+    "https://www.facebook.com/profile.php?id=61568840243725",
+    "https://wa.me/5493834803604"
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -105,7 +105,8 @@
                 <p class="hero-sub">Cambio de módulo, bateria y pin de carga. Accesorios para celulares y mas.
                     Presupuesto sin cargo</p>
                 <div class="hero-buttons">
-                    <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="btn-primary">Consultá por WhatsApp</a>
+                    <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
+                        class="btn-primary">Consultá por WhatsApp</a>
                     <a href="#servicios" class="btn-secondary">Ver servicios</a>
                 </div>
             </div>
@@ -169,19 +170,26 @@
 
                         <div class="form-group">
                             <label for="cotizador-modelo">Modelo (Opcional)</label>
-                            <input type="text" id="cotizador-modelo" class="form-control" placeholder="Ej: Moto G22, S21, iPhone 11...">
+                            <input type="text" id="cotizador-modelo" class="form-control"
+                                placeholder="Ej: Moto G22, S21, iPhone 11...">
                         </div>
 
                         <div class="form-group cotizador-full">
                             <label for="cotizador-falla">Servicio o problema principal</label>
                             <select id="cotizador-falla" class="form-select" required>
                                 <option value="" disabled selected>Seleccioná el problema</option>
-                                <option value="Cambio de módulo / Pantalla rota">Cambio de módulo / Pantalla rota</option>
-                                <option value="Cambio de batería (No retiene carga)">Cambio de batería (No retiene carga)</option>
-                                <option value="Cambio de pin de carga / No carga">Cambio de pin de carga / No carga</option>
-                                <option value="Problemas de audio / Micrófono / Altavoz">Problemas de audio / Micrófono / Altavoz</option>
-                                <option value="Reparación por daños de humedad / Agua">Reparación por daños de humedad / Agua</option>
-                                <option value="Otro problema técnico / Diagnóstico general">Otro problema técnico / Diagnóstico general</option>
+                                <option value="Cambio de módulo / Pantalla rota">Cambio de módulo / Pantalla rota
+                                </option>
+                                <option value="Cambio de batería (No retiene carga)">Cambio de batería (No retiene
+                                    carga)</option>
+                                <option value="Cambio de pin de carga / No carga">Cambio de pin de carga / No carga
+                                </option>
+                                <option value="Problemas de audio / Micrófono / Altavoz">Problemas de audio / Micrófono
+                                    / Altavoz</option>
+                                <option value="Reparación por daños de humedad / Agua">Reparación por daños de humedad /
+                                    Agua</option>
+                                <option value="Otro problema técnico / Diagnóstico general">Otro problema técnico /
+                                    Diagnóstico general</option>
                             </select>
                         </div>
                     </div>
@@ -266,20 +274,16 @@
                         </div>
                     </div>
 
-                    <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="btn-primary btn-mapa">
+                    <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank"
+                        rel="noopener noreferrer" class="btn-primary btn-mapa">
                         <i class="fa-solid fa-diamond-turn-right"></i> Cómo llegar en Google Maps
                     </a>
                 </div>
 
                 <div class="ubicacion-mapa">
-                    <iframe 
-                        title="Mapa de ubicación de Santec"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.2435748923057!2d-65.7878844!3d-28.4722051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942428b1220021a9%3A0x6b1355418eb5f234!2sLa%20Pampa%201678%2C%20K4700%20San%20Fernando%20del%20Valle%20de%20Catamarca%2C%20Catamarca!5e0!3m2!1ses!2sar!4v1710000000000!5m2!1ses!2sar" 
-                        width="100%" 
-                        height="320" 
-                        style="border:0;" 
-                        allowfullscreen="" 
-                        loading="lazy" 
+                    <iframe title="Mapa de ubicación de Santec"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.2435748923057!2d-65.7878844!3d-28.4722051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942428b1220021a9%3A0x6b1355418eb5f234!2sLa%20Pampa%201678%2C%20K4700%20San%20Fernando%20del%20Valle%20de%20Catamarca%2C%20Catamarca!5e0!3m2!1ses!2sar!4v1710000000000!5m2!1ses!2sar"
+                        width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
@@ -301,7 +305,10 @@
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </summary>
                     <div class="faq-answer">
-                        <p>Los trabajos habituales como cambio de módulo/pantalla, reemplazo de batería o cambio de pin de carga se entregan generalmente <strong>en el mismo día</strong> (entre 2 y 4 horas según demanda). En reparaciones más complejas a nivel placa te brindamos un plazo estimado exacto en el diagnóstico.</p>
+                        <p>Los trabajos habituales como cambio de módulo/pantalla, reemplazo de batería o cambio de pin
+                            de carga se entregan generalmente <strong>en el mismo día</strong> (entre 2 y 4 horas según
+                            demanda). En reparaciones más complejas a nivel placa te brindamos un plazo estimado exacto
+                            en el diagnóstico.</p>
                     </div>
                 </details>
 
@@ -311,7 +318,9 @@
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </summary>
                     <div class="faq-answer">
-                        <p>Sí, absolutamente. Todas nuestras reparaciones cuentan con <strong>garantía propia por escrito</strong> para cubrir cualquier eventualidad de fábrica del repuesto instalado. Te damos tranquilidad total sobre nuestro trabajo.</p>
+                        <p>Sí, absolutamente. Todas nuestras reparaciones cuentan con <strong>garantía propia por
+                                escrito</strong> para cubrir cualquier eventualidad de fábrica del repuesto instalado.
+                            Te damos tranquilidad total sobre nuestro trabajo.</p>
                     </div>
                 </details>
 
@@ -321,7 +330,9 @@
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </summary>
                     <div class="faq-answer">
-                        <p>No, el presupuesto es <strong>100% sin cargo y sin compromiso</strong>. Podés escribirnos por WhatsApp o acercarte a nuestro taller en Calle La Pampa 1678 para que evaluemos tu equipo.</p>
+                        <p>No, el presupuesto es <strong>100% sin cargo y sin compromiso</strong>. Podés escribirnos por
+                            WhatsApp o acercarte a nuestro taller en Calle La Pampa 1678 para que evaluemos tu equipo.
+                        </p>
                     </div>
                 </details>
 
@@ -331,7 +342,9 @@
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </summary>
                     <div class="faq-answer">
-                        <p>En arreglos de hardware (como pantalla, pin o batería) <strong>tus datos personales se mantienen intactos</strong>. Cuidamos rigurosamente la privacidad de tu información y no tocamos tus archivos.</p>
+                        <p>En arreglos de hardware (como pantalla, pin o batería) <strong>tus datos personales se
+                                mantienen intactos</strong>. Cuidamos rigurosamente la privacidad de tu información y no
+                            tocamos tus archivos.</p>
                     </div>
                 </details>
 
@@ -341,7 +354,9 @@
                         <i class="fa-solid fa-chevron-down faq-icon"></i>
                     </summary>
                     <div class="faq-answer">
-                        <p>Aceptamos efectivo, transferencias bancarias (alias/CBU), Mercado Pago y tarjetas de débito/crédito. Abonás una vez que tu equipo esté reparado y comprobado en nuestro taller.</p>
+                        <p>Aceptamos efectivo, transferencias bancarias (alias/CBU), Mercado Pago y tarjetas de
+                            débito/crédito. Abonás una vez que tu equipo esté reparado y comprobado en nuestro taller.
+                        </p>
                     </div>
                 </details>
             </div>
@@ -359,7 +374,8 @@
                     </div>
 
                     <div class="contacto-datos">
-                        <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="contacto-dato contacto-dato-link">
+                        <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank"
+                            rel="noopener noreferrer" class="contacto-dato contacto-dato-link">
                             <i class="fa-solid fa-location-dot"></i>
                             <div>
                                 <span class="dato-label">Dirección</span>
@@ -382,7 +398,8 @@
                         <div class="separador"></div>
 
 
-                        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="contacto-dato contacto-dato-link">
+                        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
+                            class="contacto-dato contacto-dato-link">
                             <i class="fa-solid fa-phone"></i>
                             <div>
                                 <span class="dato-label">WhatsApp</span>
@@ -414,7 +431,8 @@
             </div>
             <div>
                 <p class="footer-col-title">Contacto</p>
-                <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="footer-dato footer-dato-link">
+                <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer"
+                    class="footer-dato footer-dato-link">
                     <i class="fa-solid fa-location-dot"></i>
                     <span>La Pampa 1678, Catamarca</span>
                 </a>
@@ -422,7 +440,8 @@
                     <i class="fa-solid fa-clock"></i>
                     <span>Lun a Sáb · 09:00 a 22:00</span>
                 </div>
-                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="footer-dato footer-dato-link">
+                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
+                    class="footer-dato footer-dato-link">
                     <i class="fa-solid fa-phone"></i>
                     <span>+54 9 383 480 3604</span>
                 </a>
@@ -432,9 +451,12 @@
             <span>© 2026 Santec. Todos los derechos reservados.</span>
             <!-- Atributos aria-label y rel en enlaces externos/sociales -->
             <div class="footer-redes">
-                <a href="https://www.instagram.com/santecreparacion/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Santec"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61568840243725" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Santec"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Santec"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/santecreparacion/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram de Santec"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61568840243725" target="_blank"
+                    rel="noopener noreferrer" aria-label="Facebook de Santec"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
+                    aria-label="WhatsApp de Santec"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
         </div>
     </footer>
@@ -445,7 +467,8 @@
             <span class="status-dot"></span>
             <span class="status-text">Atención en línea</span>
         </div>
-        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Consultar por WhatsApp con Santec">
+        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+            aria-label="Consultar por WhatsApp con Santec">
             <i class="fa-brands fa-whatsapp"></i>
             <span class="whatsapp-pulse"></span>
         </a>
