@@ -18,7 +18,7 @@
     <link rel="icon" type="image/ico" href="img/favicon.ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="estilos.css">
-    <title>Santec - Reparaciones</title>
+    <title>Santec - Reparaciones de celulares en Catamarca</title>
 </head>
 
 <body>
@@ -29,11 +29,11 @@
 
                 <button class="nav-toggle" aria-label="Abrir menú">
                     <i class="fa-solid fa-bars"></i>
-                </button>   
+                </button>
                 <ul class="nav-links">
-
                     <li><a href="#servicios">Servicios</a></li>
                     <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                 </ul>
             </div>
@@ -49,7 +49,7 @@
                 <p class="hero-sub">Cambio de módulo, bateria y pin de carga. Accesorios para celulares y mas.
                     Presupuesto sin cargo</p>
                 <div class="hero-buttons">
-                    <a href="#contacto" class="btn-primary">Consultá por Whatsapp</a>
+                    <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="btn-primary">Consultá por WhatsApp</a>
                     <a href="#servicios" class="btn-secondary">Ver servicios</a>
                 </div>
             </div>
@@ -66,29 +66,24 @@
             </div>
 
             <div class="servicios-grid">
-                <div class="grid-columna">
+                <!-- Mejora A: Uso de etiquetas semánticas <article> en la grilla de servicios -->
+                <article class="grid-columna">
                     <i class="fa-solid fa-mobile-screen servicios-icon"></i>
-                    <h3>Cambio de modulos</h3>
+                    <h3>Cambio de módulos</h3>
                     <p>Pantalla original o alternativa</p>
-                </div>
+                </article>
 
-                <div class="grid-columna">
+                <article class="grid-columna">
                     <i class="fa-solid fa-battery-full servicios-icon"></i>
-                    <h3>Cambio de baterias</h3>
-                    <p>Duracion garantizada</p>
-                </div>
+                    <h3>Cambio de baterías</h3>
+                    <p>Duración garantizada</p>
+                </article>
 
-                <div class="grid-columna">
+                <article class="grid-columna">
                     <i class="fa-solid fa-plug servicios-icon"></i>
                     <h3>Cambio de pin de carga</h3>
                     <p>Todas las marcas y modelos</p>
-
-
-
-
-                </div>
-
-            </div>
+                </article>
             </div>
         </section>
 
@@ -131,26 +126,79 @@
             </div>
         </section>
 
+        <!-- SECCION UBICACION -->
+        <section id="ubicacion">
+            <div class="ubicacion-header">
+                <p class="eyebrow">¿Dónde encontrarnos?</p>
+                <h2>Nuestra <span class="accent">Ubicación</span></h2>
+                <p>Acercate a nuestro taller en Catamarca para darte atención personalizada y presupuesto sin cargo</p>
+            </div>
+
+            <div class="ubicacion-grid">
+                <div class="ubicacion-card">
+                    <div class="ubicacion-item">
+                        <i class="fa-solid fa-location-dot ubicacion-icon"></i>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Calle La Pampa 1678, San Fernando del Valle de Catamarca</p>
+                        </div>
+                    </div>
+
+                    <div class="ubicacion-item">
+                        <i class="fa-solid fa-clock ubicacion-icon"></i>
+                        <div>
+                            <h3>Horario de atención</h3>
+                            <p>Lunes a Sábado · 09:00 a 22:00 hs</p>
+                        </div>
+                    </div>
+
+                    <div class="ubicacion-item">
+                        <i class="fa-solid fa-shield-halved ubicacion-icon"></i>
+                        <div>
+                            <h3>Atención presencial</h3>
+                            <p>Diagnóstico en el acto y recepción de equipos con comprobante</p>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="btn-primary btn-mapa">
+                        <i class="fa-solid fa-diamond-turn-right"></i> Cómo llegar en Google Maps
+                    </a>
+                </div>
+
+                <div class="ubicacion-mapa">
+                    <iframe 
+                        title="Mapa de ubicación de Santec"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.2435748923057!2d-65.7878844!3d-28.4722051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942428b1220021a9%3A0x6b1355418eb5f234!2sLa%20Pampa%201678%2C%20K4700%20San%20Fernando%20del%20Valle%20de%20Catamarca%2C%20Catamarca!5e0!3m2!1ses!2sar!4v1710000000000!5m2!1ses!2sar" 
+                        width="100%" 
+                        height="320" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
         <section id="contacto">
             <div class="contacto-container">
                 <div class="contacto-banner">
                     <p class="eyebrow">Contacto</p>
                     <h2>¿Tu celular tiene un problema? <span class="accent">Hablemos</span></h2>
-                    <p>Respondemos rapido. Presupuesto sin cargo y sin compromiso</p>
+                    <p>Respondemos rápido. Presupuesto sin cargo y sin compromiso</p>
                     <div>
-                        <a href="http://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
-                            class="btn-primary">Escribinos por
-                            Whatsapp</a>
+                        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer"
+                            class="btn-primary">Escribinos por WhatsApp</a>
                     </div>
 
                     <div class="contacto-datos">
-                        <div class="contacto-dato">
+                        <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="contacto-dato contacto-dato-link">
                             <i class="fa-solid fa-location-dot"></i>
                             <div>
-                                <span class="dato-label">Direccion</span>
-                                <span class="dato-valor">Calle La Pampa 1678 </span>
+                                <span class="dato-label">Dirección</span>
+                                <span class="dato-valor">Calle La Pampa 1678</span>
                             </div>
-                        </div>
+                        </a>
 
                         <div class="separador"></div>
 
@@ -167,14 +215,13 @@
                         <div class="separador"></div>
 
 
-
-                        <div class="contacto-dato">
+                        <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="contacto-dato contacto-dato-link">
                             <i class="fa-solid fa-phone"></i>
                             <div>
-                                <span class="dato-label">Whatsapp</span>
+                                <span class="dato-label">WhatsApp</span>
                                 <span class="dato-valor">+54 9 383 480 3604</span>
                             </div>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -185,42 +232,49 @@
         <div class="footer-grid">
             <div>
                 <p class="footer-logo">SANTEC</p>
-                <p> Servicio técnico especializado en reparación de celulares en Catamarca. Garantía propia en todos los
+                <p>Servicio técnico especializado en reparación de celulares en Catamarca. Garantía propia en todos los
                     trabajos.
                 </p>
             </div>
             <div class="footer-links">
-                <p class="footer-col-title">links rapidos</P>
+                <!-- Mejora A: Corrección de sintaxis de etiqueta HTML -->
+                <p class="footer-col-title">Links rápidos</p>
                 <a href="#servicios">Servicios</a>
                 <a href="#nosotros">Sobre nosotros</a>
+                <a href="#ubicacion">Ubicación</a>
                 <a href="#contacto">Contacto</a>
             </div>
             <div>
-                <p>Contacto</p>
-                <div class="footer-dato">
+                <p class="footer-col-title">Contacto</p>
+                <a href="https://maps.google.com/?q=La+Pampa+1678,+Catamarca" target="_blank" rel="noopener noreferrer" class="footer-dato footer-dato-link">
                     <i class="fa-solid fa-location-dot"></i>
-                    <span> La Pampa 1678, Catamarca</span>
-                </div>
+                    <span>La Pampa 1678, Catamarca</span>
+                </a>
                 <div class="footer-dato">
                     <i class="fa-solid fa-clock"></i>
-                    <span> Lun a Sáb · 09:00 a 22:00</span>
+                    <span>Lun a Sáb · 09:00 a 22:00</span>
                 </div>
-                <div class="footer-dato">
+                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="footer-dato footer-dato-link">
                     <i class="fa-solid fa-phone"></i>
                     <span>+54 9 383 480 3604</span>
-                </div>
-
+                </a>
             </div>
         </div>
         <div class="footer-bottom">
             <span>© 2026 Santec. Todos los derechos reservados.</span>
+            <!-- Mejora B: Atributos aria-label y rel en enlaces externos/sociales -->
             <div class="footer-redes">
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Santec"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Santec"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Santec"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
         </div>
     </footer>
+
+    <!-- Mejora C: Botón flotante de WhatsApp para mejorar conversión -->
+    <a href="https://wa.me/5493834803604" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Consultar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
 
     <script>
         const toggle = document.querySelector('.nav-toggle');
@@ -233,4 +287,4 @@
     </script>
 </body>
 
-</html>>
+</html>
