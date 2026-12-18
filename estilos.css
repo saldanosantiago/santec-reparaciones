@@ -29,7 +29,7 @@ body.no-scroll {
 header {
     position: sticky;
     top: 0;
-    z-index: 1000;
+    z-index: 1100;
 }
 
 .nav-container {
@@ -42,6 +42,7 @@ header {
     justify-content: space-between;
     padding: 12px 40px;
     position: relative;
+    z-index: 1100;
 }
 
 /* Dark Overlay para Menú Mobile (Tarea 8) */
@@ -51,10 +52,10 @@ header {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-color: rgba(10, 15, 26, 0.78);
+    background-color: rgba(10, 15, 26, 0.82);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
-    z-index: 998;
+    z-index: 1000;
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.3s ease, visibility 0.3s ease;
@@ -575,7 +576,7 @@ BOTON FLOTANTE DE WHATSAPP (MEJORA 2)
     position: fixed;
     bottom: 24px;
     right: 24px;
-    z-index: 9999;
+    z-index: 900;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -939,13 +940,13 @@ MAS DETALLES
         top: 100%;
         left: 0;
         width: 100%;
-        background: var(--color-card);
+        background-color: var(--color-card);
         padding: 16px 20px;
-        gap: 8px;
+        gap: 4px;
         border-bottom: 1px solid var(--color-accent-hover);
         box-sizing: border-box;
-        z-index: 1001;
-        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+        z-index: 1100;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
     }
 
     .nav-links.active {
@@ -954,12 +955,26 @@ MAS DETALLES
 
     .nav-links a {
         color: var(--color-text);
-        font-size: 15px;
+        font-size: 16px;
         font-weight: 600;
         width: 100%;
-        padding: 12px 8px;
-        border-bottom: 1px solid rgba(0, 212, 255, 0.08);
+        padding: 14px 12px;
+        border-bottom: 1px solid rgba(0, 212, 255, 0.1);
         box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        transition: color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+        color: var(--color-accent);
+        background-color: rgba(0, 212, 255, 0.05);
+    }
+
+    .nav-links li {
+        width: 100%;
     }
 
     .nav-links li:last-child a {
